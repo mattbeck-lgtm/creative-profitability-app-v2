@@ -1,6 +1,6 @@
 # Creative Profitability Estimator
 
-Vite + React + Tailwind app.
+Fixed Vite + React + Tailwind v3 package.
 
 Vercel settings:
 - Framework Preset: Vite
